@@ -1,0 +1,8 @@
+# En node_modules van todas las dependencias, no es necesario subirlo a githuib
+node_modules 
+
+#Almacena las claves secretas y otras variables de entorno, no es necesario subirlo a githuib
+.env
+#Almacena los archivos de construcción, no es necesario subirlo a githuib
+
+dist

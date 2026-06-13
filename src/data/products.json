@@ -1,0 +1,47 @@
+[
+  {
+    "id": "uuid-1234-abcd-efgh",
+    "title": "Triple X",
+    "description": "Pan de Papa, 3 Carnes, 6 Fetas de Cheddar, Panceta y Barbacoa",
+    "price": 16000,
+    "status": "active",
+    "stock": 10,
+    "category": "triple"
+  },
+  {
+    "id": "uuid-5678-ijkl-mnop",
+    "title": "Triple Oklahoma",
+    "description": "Pan de Papa, 3 Carnes, 6 Fetas de Cheddar, Cebolla Smash, Salsa OK",
+    "price": 15000,
+    "status": "active",
+    "stock": 15,
+    "category": "triple"
+  },
+  {
+    "id": "uuid-9012-qrst-uvwx",
+    "title": "Zeus",
+    "description": "Pan de Papa, 2 Carnes, 4 Fetas de Cheddar, Panceta, Cebolla Caramelizada y Salsa Zeus",
+    "price": 14000,
+    "status": "active",
+    "stock": 20,
+    "category": "doble"
+  },
+  {
+    "id": "uuid-4567-wxyz-1234",
+    "title": "Doble Gus",
+    "description": "Pan de Papa, 2 Carnes, 4 Fetas de Cheddar, Salsa Gus",
+    "price": 13000,
+    "status": "active",
+    "stock": 20,
+    "category": "doble"
+  },
+  {
+    "id": "uuid-5678-ijkl-mnop",
+    "title": "Rick",
+    "description": "Pan de Papa, 1 Carne, 2 Fetas de Cheddar, Lechuga, Tomate y Mayo Casera",
+    "price": 12000,
+    "status": "active",
+    "stock": 15,
+    "category": "simple"
+  }
+]
